@@ -1,0 +1,23 @@
+{
+  "name": "autenticacao-tarefa",
+  "version": "1.0.0",
+  "description": "Sistema de autenticação simples",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "autenticação",
+    "nodejs",
+    "express"
+  ],
+  "author": "Seu Nome",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
